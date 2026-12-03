@@ -20,7 +20,6 @@ slowapi==0.1.9
 python-jose[cryptography]==3.3.0
 bcrypt==4.2.1
 python-multipart==0.0.20
-PyJWT==2.8.0
 
 # --- Database & ORM ---
 sqlalchemy==2.0.36
@@ -46,13 +45,8 @@ minio==7.2.13
 # --- Data science stack ---
 numpy>=2.0.0
 pandas==2.2.3
+openpyxl==3.1.2
 duckdb==1.1.3
-
-
-# --- Visualization ---
-matplotlib==3.9.2
-seaborn==0.13.2
-plotly==5.24.1
 
 # --- Integrations ---
 kagglehub>=0.3.0

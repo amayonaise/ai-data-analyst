@@ -1108,10 +1108,8 @@ pandas,
 numpy,
 matplotlib,
 seaborn,
-plotly,
 scipy,
 statsmodels,
-sklearn,
 openpyxl,
 xlrd,
 json,
@@ -1124,10 +1122,7 @@ re,
 io,
 pathlib,
 typing,
-warnings,
-sqlalchemy,
-pymysql,
-sqlparse.
+warnings.
 """
 
 

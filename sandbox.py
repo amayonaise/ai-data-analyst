@@ -17,12 +17,11 @@ except ImportError:
     TEMP_ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "temp")
 
 _ALLOWED_IMPORTS = {
-    "pandas", "numpy", "matplotlib", "seaborn", "plotly",
-    "scipy", "statsmodels", "sklearn", "scikit-learn",
+    "pandas", "numpy", "matplotlib", "seaborn",
+    "scipy", "statsmodels",
     "openpyxl", "xlrd", "json", "math", "datetime",
     "collections", "itertools", "functools", "re",
     "io", "pathlib", "typing", "warnings", "textwrap",
-    "sqlalchemy", "pymysql", "sqlparse",
 }
 _BLOCKED_PATTERNS = [
     r"\bos\.(?:system|popen|exec|spawn|remove|rmdir|rename|replace|chmod|chown|kill|getenv|environ)\b",
